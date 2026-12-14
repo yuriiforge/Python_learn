@@ -12,6 +12,7 @@ in the order I built them.
 | [`py2_task_manager`](py2_task_manager) | A to-do list app for the command line that saves tasks to a text file, plus practice with loops and a GUI version in progress. |
 | [`report_robot`](report_robot) | Reads sales spreadsheets, builds a PDF report with a chart, and emails it. |
 | [`weather_api`](weather_api) | A Flask web API that serves historical temperature data by station, date and year. |
+| [`weather_forecast`](weather_forecast) | A Streamlit web app that shows a 5-day forecast (temperature chart or sky pictures) for any city, using the OpenWeather API. |
 
 ## Running a project
 
@@ -30,6 +31,8 @@ Some projects need files that aren't in the repo:
 
 - `weather_api` needs the weather dataset in `weather_api/data_small/`.
 - `report_robot` needs a `.env` file with the email account to send from.
+- `weather_forecast` needs a free OpenWeather API key in `weather_forecast/.env`
+  (copy `.env.example`). Start it with `streamlit run main.py`.
 
 ## Status
 
