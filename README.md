@@ -13,6 +13,7 @@ in the order I built them.
 | [`report_robot`](report_robot) | Reads sales spreadsheets, builds a PDF report with a chart, and emails it. |
 | [`weather_api`](weather_api) | A Flask web API that serves historical temperature data by station, date and year. |
 | [`weather_forecast`](weather_forecast) | A Streamlit web app that shows a 5-day forecast (temperature chart or sky pictures) for any city, using the OpenWeather API. |
+| [`book_analyzer`](book_analyzer) | Jupyter notebooks that analyze a book's text: regex search, most common words, and sentiment per chapter with NLTK. |
 
 ## Running a project
 
