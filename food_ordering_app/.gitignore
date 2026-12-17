@@ -1,0 +1,4 @@
+__pycache__/
+*.zip
+# Has the admin account and login sessions
+db.sqlite3
