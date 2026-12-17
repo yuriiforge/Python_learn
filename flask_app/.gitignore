@@ -1,0 +1,5 @@
+.env
+__pycache__/
+# Databases hold the submitted names and emails
+instance/
+*.db
